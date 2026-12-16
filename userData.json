@@ -1,0 +1,10 @@
+{
+    "username": "Guest",
+    "completedLessons": [],
+    "quizScore": 0,
+    "practiceProgress": 0,
+    "preferences": {
+        "sound": true,
+        "theme": "light"
+    }
+}

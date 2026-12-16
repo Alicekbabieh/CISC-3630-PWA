@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#123d32">
+
+    <title>About | Pickleball Academy</title>
+
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <a href="index.html" class="brand">
+            <span class="brand-icon">🏓</span>
+            <span>PICKLEBALL <strong>ACADEMY</strong></span>
+        </a>
+
+        <a href="index.html" class="button button-primary">
+            Back to Home →
+        </a>
+    </header>
+
+    <main class="section">
+        <div class="section-heading">
+            <p class="eyebrow">ABOUT THIS PROJECT</p>
+            <h2>Welcome to <span>Pickleball Academy.</span></h2>
+            <p class="section-description">
+                Pickleball Academy is a beginner-friendly learning
+                website designed to introduce players to the
+                equipment, techniques, rules, and basics of pickleball.
+            </p>
+        </div>
+
+        <article class="info-card">
+            <div class="card-icon">🏓</div>
+            <h3>Our Goal</h3>
+            <p>
+                Our goal is to make learning pickleball simple,
+                enjoyable, and accessible to beginners.
+            </p>
+            <br>
+            <h3>What You Can Learn</h3>
+            <p>
+                Explore beginner lessons, learn the rules,
+                watch instructional videos, track your practice
+                progress, and test your knowledge with our quiz.
+            </p>
+            <br>
+            <h3>Progressive Web App</h3>
+            <p>
+                Pickleball Academy is also a Progressive Web App.
+                It can be installed on supported devices and
+                uses a service worker to make cached website
+                content available offline.
+            </p>
+        </article>
+    </main>
+
+    <footer class="site-footer">
+        <a href="index.html" class="footer-brand">
+            🏓 PICKLEBALL <strong>ACADEMY</strong>
+        </a>
+        <p>Learn the game. Practice your skills. Have fun!</p>
+        <p class="copyright">
+            © 2026 Pickleball Academy. Educational Project.
+        </p>
+    </footer>
+
+    <script>
+        if ("serviceWorker" in navigator) {
+            window.addEventListener("load", () => {
+                navigator.serviceWorker.register("./service-worker.js")
+                    .catch(error => console.error(error));
+            });
+        }
+    </script>
+</body>
+</html>
