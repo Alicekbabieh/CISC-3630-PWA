@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn pickleball with beginner-friendly lessons, practice tracking, court basics, and an interactive quiz.">
+    <meta name="theme-color" content="#123d32">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="Pickleball Academy">
+
+    <title>Pickleball Academy | Learn. Play. Improve.</title>
+
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" href="icons/icon-192.png" type="image/png">
+    <link rel="apple-touch-icon" href="icons/icon-192.png">
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+        <a href="#home" class="brand">
+            <span class="brand-icon">🏓</span>
+            <span>PICKLEBALL <strong>ACADEMY</strong></span>
+        </a>
+
+        <button class="menu-toggle" id="menu-toggle"
+                aria-label="Open menu" aria-expanded="false"
+                aria-controls="nav-links">
+            <span></span><span></span><span></span>
+        </button>
+
+        <nav class="nav-links" id="nav-links">
+            <a href="#home">Home</a>
+            <a href="#learn">Lessons</a>
+            <a href="#techniques">Techniques</a>
+            <a href="#rules">Rules</a>
+            <a href="#practice">Practice</a>
+            <a href="#quiz">Quiz</a>
+        </nav>
+
+        <button id="install-button" class="install-button" hidden>
+            ↓ Install App
+        </button>
+    </header>
+
+    <div class="connection-banner" id="connection-status" hidden>
+        <span>●</span> You're offline. Your saved lessons are still available.
+    </div>
+
+    <main id="main">
+
+        <!-- HERO -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <div class="hero-label">
+                    <span class="label-dot"></span>
+                    YOUR BEGINNER'S GUIDE
+                </div>
+
+                <h1>
+                    Learn to Play
+                    <span>Pickleball.</span>
+                </h1>
+
+                <p class="hero-description">
+                    New to pickleball? You're in the right place.
+                    Learn the equipment, techniques, rules, and skills
+                    you need to step onto the court with confidence.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#learn" class="button button-primary">
+                        Start Learning <span>→</span>
+                    </a>
+                    <a href="#practice" class="button button-outline">
+                        Track My Progress
+                    </a>
+                </div>
+
+                <div class="hero-features">
+                    <span>✓ Beginner friendly</span>
+                    <span>✓ Learn at your own pace</span>
+                </div>
+            </div>
+
+            <div class="hero-image-wrap">
+                <div class="hero-image-frame">
+                    <img src="images/Pickleball Court.jpeg"
+                         alt="Pickleball court"
+                         fetchpriority="high">
+                </div>
+
+                <div class="floating-card">
+                    <span class="floating-icon">🏆</span>
+                    <div>
+                        <strong>Ready to play?</strong>
+                        <small>Your pickleball journey starts here.</small>
+                    </div>
+                </div>
+
+                <div class="hero-decoration">PLAY</div>
+            </div>
+        </section>
+
+        <!-- INTRODUCTION -->
+        <section class="section intro-section" id="learn">
+            <div class="section-heading">
+                <p class="eyebrow">FIRST THINGS FIRST</p>
+                <h2>What Is <span>Pickleball?</span></h2>
+                <p class="section-description">
+                    Pickleball is a paddle sport that combines elements
+                    of tennis, badminton, and table tennis. Players use
+                    solid paddles to hit a lightweight, perforated ball
+                    over a net. It can be played as singles or doubles.
+                </p>
+            </div>
+
+            <div class="info-grid">
+                <article class="info-card">
+                    <div class="card-icon">
+                        <img src="images/Easy to learn.png" alt="Pickleball paddle" loading="lazy">
+                    </div>
+                    <h3>Easy to Learn</h3>
+                    <p>
+                        Pickleball is beginner-friendly and easy to
+                        understand with practice.
+                    </p>
+                    <span class="card-number">01</span>
+                </article>
+
+                <article class="info-card">
+                    <div class="card-icon">
+                        <img src="images/playing together.jpeg" alt="Play Together" loading="lazy">
+                    </div>
+                    <h3>Play Together</h3>
+                    <p>
+                        Play with a partner in doubles or compete
+                        one-on-one in singles.
+                    </p>
+                    <span class="card-number">02</span>
+                </article>
+
+                <article class="info-card">
+                    <div class="card-icon">
+                        <img src="images/Active.jpeg" alt="Stay Active" loading="lazy">
+                    </div>
+                    <h3>Stay Active</h3>
+                    <p>
+                        Improve coordination, movement, and fitness
+                        while having fun.
+                    </p>
+                    <span class="card-number">03</span>
+                </article>
+            </div>
+        </section>
+
+        <!-- EQUIPMENT -->
+        <section class="section equipment-section" id="equipment">
+            <div class="section-heading">
+                <p class="eyebrow">LESSON 01</p>
+                <h2>Know Your <span>Equipment.</span></h2>
+                <p class="section-description">
+                    Before you play, get familiar with the basic
+                    equipment used on the pickleball court.
+                </p>
+            </div>
+
+            <div class="lesson-grid">
+                <div class="lesson-image">
+                    <img src="images/Grip.jpg"
+                         alt="Holding a pickleball paddle"
+                         loading="lazy">
+                    <span class="image-tag">THE BASICS</span>
+                </div>
+
+                <div class="lesson-content">
+                    <article class="lesson-point">
+                        <span class="lesson-number">01</span>
+                        <div>
+                            <h3>The Paddle</h3>
+                            <p>
+                                A pickleball paddle is used to hit
+                                the ball. Unlike tennis rackets,
+                                paddles have a solid surface without strings.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="lesson-point">
+                        <span class="lesson-number">02</span>
+                        <div>
+                            <h3>The Ball</h3>
+                            <p>
+                                Pickleballs are lightweight plastic
+                                balls with holes throughout their surface.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="lesson-point">
+                        <span class="lesson-number">03</span>
+                        <div>
+                            <h3>The Court</h3>
+                            <p>
+                                Pickleball is played on a rectangular
+                                court with a net in the middle.
+                            </p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- TECHNIQUES -->
+        <section class="section techniques-section" id="techniques">
+            <div class="section-heading">
+                <p class="eyebrow">LESSON 02</p>
+                <h2>Learn the Basic <span>Techniques.</span></h2>
+                <p class="section-description">
+                    Start with these four beginner skills.
+                    Practice each one to become more comfortable
+                    on the court.
+                </p>
+            </div>
+
+            <div class="technique-grid">
+                <article class="technique-card">
+                    <img src="images/Ready Position.jpeg" alt="Pickleball ready position" loading="lazy">
+                    <div class="technique-content">
+                        <span class="step-label">TECHNIQUE 01</span>
+                        <h3>Ready Position</h3>
+                        <p>
+                            Keep your knees slightly bent, feet
+                            shoulder-width apart, and paddle in
+                            front of your body. Stay balanced and
+                            prepare to move.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="technique-card">
+                    <img src="images/Serve.png" alt="Pickleball serve position" loading="lazy">
+                    <div class="technique-content">
+                        <span class="step-label">TECHNIQUE 02</span>
+                        <h3>The Serve</h3>
+                        <p>
+                            Start each rally by serving the ball
+                            diagonally into the opposite service
+                            court. The serve must land in the
+                            correct service area.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="technique-card">
+                    <img src="images/Dink Shot.jpeg" alt="Pickleball dink shot" loading="lazy">
+                    <div class="technique-content">
+                        <span class="step-label">TECHNIQUE 03</span>
+                        <h3>The Dink</h3>
+                        <p>
+                            A dink is a soft shot that lands in
+                            your opponent's kitchen. It helps slow
+                            down the game and create opportunities.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="technique-card">
+                    <img src="images/Volley.png" alt="Pickleball volley" loading="lazy">
+                    <div class="technique-content">
+                        <span class="step-label">TECHNIQUE 04</span>
+                        <h3>The Volley</h3>
+                        <p>
+                            A volley happens when you hit the ball
+                            before it bounces. You cannot volley
+                            while standing in the kitchen.
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- VIDEO -->
+         <section class="section video-section">
+            <div class="section-heading">
+                <p class="eyebrow">WATCH AND LEARN</p>
+                <h2>See Pickleball in <span>Action.</span></h2>
+                <p class="section-description">
+                    Watch an instructional video to see how
+                    pickleball is played.
+                </p>
+            </div>
+            <div class="video-container">
+                <iframe
+                    src="https://www.youtube.com/embed/fTvPYdKZqO0"
+                    title="Pickleball instructional video"
+                    loading="lazy"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allowfullscreen>
+                </iframe>
+            </div>
+        </section>
+
+        <!-- RULES -->
+        <section class="section rules-section" id="rules">
+            <div class="section-heading">
+                <p class="eyebrow">LESSON 03</p>
+                <h2>Understand the <span>Rules.</span></h2>
+                <p class="section-description">
+                    Knowing the basic rules makes the game easier
+                    and more fun to play.
+                </p>
+            </div>
+
+            <div class="rules-grid">
+                <article class="rule-card">
+                    <span class="rule-number">01</span>
+                    <div>
+                        <h3>The Serve</h3>
+                        <p>
+                            The serve must be made diagonally across
+                            the court and land in the correct service area.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="rule-card">
+                    <span class="rule-number">02</span>
+                    <div>
+                        <h3>Two-Bounce Rule</h3>
+                        <p>
+                            After the serve, the receiving team must
+                            let the ball bounce once. The serving team
+                            must also let the return bounce once.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="rule-card">
+                    <span class="rule-number">03</span>
+                    <div>
+                        <h3>The Kitchen</h3>
+                        <p>
+                            The kitchen is the non-volley zone next
+                            to the net. Players cannot volley while
+                            touching this zone.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="rule-card">
+                    <span class="rule-number">04</span>
+                    <div>
+                        <h3>Scoring</h3>
+                        <p>
+                            Traditional scoring awards points only
+                            to the serving team. Games are commonly
+                            played to 11 points, win by 2.
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- COURT -->
+        <section class="section court-section">
+            <div class="section-heading">
+                <p class="eyebrow">KNOW THE COURT</p>
+                <h2>Get to Know the <span>Court.</span></h2>
+                <p class="section-description">
+                    A pickleball court is 20 feet wide and 44 feet
+                    long. The non-volley zone extends 7 feet from
+                    the net on both sides.
+                </p>
+            </div>
+
+            <img class="court-image"
+                 src="images/Pickleball Court.jpeg"
+                 alt="Pickleball court layout"
+                 loading="lazy">
+        </section>
+
+        <!-- PRACTICE -->
+        <section class="section practice-section" id="practice">
+            <div class="section-heading">
+                <p class="eyebrow">YOUR TURN</p>
+                <h2>Track Your <span>Practice.</span></h2>
+                <p class="section-description">
+                    Check off each skill as you learn it.
+                    Your progress is saved on this device.
+                </p>
+            </div>
+
+            <div class="practice-panel">
+                <div class="practice-topline">
+                    <div>
+                        <h3>My Practice Goals</h3>
+                        <p>Small steps make big improvements.</p>
+                    </div>
+                    <span class="progress-count" id="progress-count">0/5</span>
+                </div>
+
+                <div class="progress-track"
+                     id="progress-bar"
+                     role="progressbar"
+                     aria-label="Practice progress"
+                     aria-valuemin="0"
+                     aria-valuemax="100"
+                     aria-valuenow="0">
+                    <div id="progress-fill"></div>
+                </div>
+
+                <p id="progress-text">Your progress: 0% complete</p>
+
+                <div class="checklist">
+                    <label class="check-item">
+                        <input type="checkbox" class="practice-check">
+                        <span class="custom-check"></span>
+                        <span>I understand how to hold a paddle.</span>
+                    </label>
+
+                    <label class="check-item">
+                        <input type="checkbox" class="practice-check">
+                        <span class="custom-check"></span>
+                        <span>I can get into the ready position.</span>
+                    </label>
+
+                    <label class="check-item">
+                        <input type="checkbox" class="practice-check">
+                        <span class="custom-check"></span>
+                        <span>I understand how to serve.</span>
+                    </label>
+
+                    <label class="check-item">
+                        <input type="checkbox" class="practice-check">
+                        <span class="custom-check"></span>
+                        <span>I understand the two-bounce rule.</span>
+                    </label>
+
+                    <label class="check-item">
+                        <input type="checkbox" class="practice-check">
+                        <span class="custom-check"></span>
+                        <span>I understand the kitchen rule.</span>
+                    </label>
+                </div>
+
+                <button class="text-button" id="reset-progress" type="button">
+                    Reset my progress ↻
+                </button>
+            </div>
+        </section>
+
+        <!-- QUIZ -->
+        <section class="section quiz-section" id="quiz">
+            <div class="section-heading">
+                <p class="eyebrow">TEST YOUR KNOWLEDGE</p>
+                <h2>Ready for the <span>Challenge?</span></h2>
+                <p class="section-description">
+                    Answer these ten questions to see how much
+                    you have learned.
+                </p>
+            </div>
+
+            <div class="quiz-container">
+                <div class="quiz-progress-track">
+                    <div id="quiz-progress-fill"></div>
+                </div>
+
+                <div id="quiz-content">
+                    <p class="question-number" id="question-number">
+                        QUESTION 1 OF 10
+                    </p>
+
+                    <h3 id="question">Loading question...</h3>
+
+                    <div class="answers" id="answers"></div>
+
+                    <button id="next-button"
+                            class="button button-primary next-button"
+                            type="button"
+                            disabled>
+                        Next Question →
+                    </button>
+                </div>
+
+                <div id="quiz-result" class="quiz-result" hidden>
+                    <div class="result-icon">🏆</div>
+                    <p class="eyebrow">QUIZ COMPLETE</p>
+                    <h3>Nice work!</h3>
+                    <p id="score-text"></p>
+                    <button id="restart-quiz"
+                            class="button button-primary"
+                            type="button">
+                        Try Again ↻
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <a href="#home" class="footer-brand">
+            🏓 PICKLEBALL <strong>ACADEMY</strong>
+        </a>
+        <p>Learn the game. Practice your skills. Have fun on the court!</p>
+        <a href="promo.html" class="footer-link">About This Website</a>
+        <p class="copyright">© 2026 Pickleball Academy. Educational Project.</p>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+</html>
